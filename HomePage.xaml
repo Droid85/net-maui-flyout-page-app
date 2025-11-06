@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="lab7.HomePage"
+             Title="HomePage">
+    <AbsoluteLayout BackgroundColor="LightGray">
+        <Frame BackgroundColor="SteelBlue"
+               BorderColor="Black"
+               CornerRadius="0"
+               Padding="10"
+               AbsoluteLayout.LayoutFlags="All"
+               AbsoluteLayout.LayoutBounds="0,0,1,0.1">
+            <Label Text="Шапка" 
+                   TextColor="White" 
+                   VerticalOptions="Center" 
+                   HorizontalOptions="Center"/>
+        </Frame>
+
+        <!-- Banner -->
+        <Frame BackgroundColor="LightYellow"
+               BorderColor="Black"
+               CornerRadius="0"
+               AbsoluteLayout.LayoutFlags="All"
+               AbsoluteLayout.LayoutBounds="0,0.13,1,0.15">
+            <Label Text="Рекламний банер"
+                   HorizontalOptions="Center"
+                   VerticalOptions="Center"/>
+        </Frame>
+
+        <!-- Main -->
+        <Frame BackgroundColor="White"
+               BorderColor="Black"
+               CornerRadius="0"
+               Padding="10"
+               AbsoluteLayout.LayoutFlags="All"
+               AbsoluteLayout.LayoutBounds="1,0.9,1,0.75">
+            <ScrollView>
+                <Label x:Name="DescriptionLabel"
+                       Text="Текстова поле"
+                       FontSize="16"/>
+            </ScrollView>
+        </Frame>
+
+        <!-- Footer -->
+        <Frame BackgroundColor="DarkGray"
+               BorderColor="Black"
+               CornerRadius="0"
+               Padding="10"
+               AbsoluteLayout.LayoutFlags="All"
+               AbsoluteLayout.LayoutBounds="0,1,1,0.1">
+            <Label Text="Футер" 
+                   HorizontalOptions="Center"
+                   VerticalOptions="Center"/>
+        </Frame>
+
+    </AbsoluteLayout>
+</ContentPage>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="lab7.MenuPage"
+             Title="MenuPage">
+    <VerticalStackLayout Padding="10" Spacing="20">
+        <Image Source="logo.jpg" HeightRequest="100" />
+        <Label Text="My Flyout App" FontSize="24" HorizontalOptions="Center" />
+
+        <Button Text="Home" Clicked="OnHomeClicked" />
+        <Button Text="About" Clicked="OnAboutClicked" />
+        <Button Text="Gallery" Clicked="OnGalleryClicked" />
+
+        <VerticalStackLayout VerticalOptions="EndAndExpand">
+            <Label Text="My App v1.1" FontSize="12" HorizontalOptions="Center" />
+        </VerticalStackLayout>
+    </VerticalStackLayout>
+</ContentPage>
